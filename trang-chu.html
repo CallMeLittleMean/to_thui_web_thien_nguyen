@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ - Tơ Thủi</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Bạn cần có cả file homepage.css và index.css nếu dùng chung -->
+    <link rel="stylesheet" href="index.css"> 
+    <link rel="stylesheet" href="homepage.css"> 
+</head>
+<body>
+
+    <header class="main-header">
+        <nav>
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="trang-chu.html">Về Tơ Thủi</a></li>
+                <!-- ĐÃ THỐNG NHẤT CLASS -->
+                <li><a href="#" class="open-booking-modal">Đăng ký vé</a></li>
+                <li><a href="index.html#lien-he">Liên hệ</a></li>
+                <li class="cart-icon-li">
+                    <!-- ĐÃ THỐNG NHẤT CLASS -->
+                    <a href="javascript:void(0);" class="open-booking-modal" title="Giỏ hàng của bạn">
+                       <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+<main id="homepage-main">
+    <!-- SECTION 1: HERO SECTION - HÀNH TRÌNH TƠ THỦI -->
+    <!-- ============================================= -->
+    <section id="hanh-trinh-to-thui" class="hero-section">
+        <img src="images/2BG1.png" alt="Bàn làm việc với những kỷ niệm Tơ Thủi" class="hero-background-image">
+        <div class="photo-collage-container">
+            <div class="collage-item photo-2025"><img src="images/2TT2025.png" alt="Tơ Thủi Minishow 2025"></div>
+            <div class="collage-item photo-2023" data-modal-image="images/2023.png"><img src="images/2TT2023.png" alt="Tơ Thủi 2023"></div>
+            <div class="collage-item photo-2024" data-modal-image="images/2024.png"><img src="images/2TT2024.png" alt="Tơ Thủi 2024"></div>
+        </div>
+        <div id="collage-modal" class="collage-modal-overlay">
+            <div class="collage-modal-content">
+                <button class="close-collage-modal">×</button>
+                <img src="" alt="Hình ảnh chi tiết Tơ Thủi">
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER CHUYỂN TIẾP GIỮA SECTION 1 VÀ 2 -->
+    <div class="floating-banner">
+        <a href="https://www.facebook.com/ToThuiMinishow?locale=vi_VN" target="_blank" rel="noopener noreferrer">
+        <img src="images/2Overlay1.png" alt="Tơ Thủi là gì?">
+        </a>
+    </div>
+
+    <!-- SECTION 2 MỚI: CÂU CHUYỆN & SỨ MỆNH -->
+    <section id="cau-chuyen" class="story-section-new">
+        <div class="story-content-new"><img src="images/2Content.png" alt="Câu chuyện và ý nghĩa của Tơ Thủi"></div>
+    </section>
+
+    <!-- BANNER CHUYỂN TIẾP GIỮA SECTION 2 VÀ 3 -->
+    <div class="transition-overlay-2">
+        <a href="https://www.facebook.com/ToThuiMinishow?locale=vi_VN" target="_blank" rel="noopener noreferrer">
+        <img src="images/2Overlay3.png" alt="Chuyển tiếp trang trí">
+        </a>
+    </div>
+
+<!-- SECTION 3 MỚI: MỤC TIÊU & SỨ MỆNH (Cấu trúc đầy đủ) -->
+<section id="section-3" class="mission-section">
+
+    <!-- Phần 1: Header và các nút bấm tương tác -->
+    <div class="mission-header">
+        <img src="images/2First.png" alt="Sứ mệnh Tơ Thủi">
+    </div>
+    <div class="clickable-buttons-container">
+        <button class="mission-btn muc-tieu-btn" data-modal-target="#muc-tieu-modal">
+            <img src="images/2muctieu.png" alt="Mục tiêu">
+        </button>
+        <button class="mission-btn su-menh-btn" data-modal-target="#su-menh-modal">
+            <img src="images/2sumenh.png" alt="Sứ mệnh">
+        </button>
+    </div>
+
+    <!-- Phần 2: Container chứa nội dung văn bản và ảnh (Phần bị thiếu) -->
+    <div class="mission-container">
+
+        <!-- 2.1 Đoạn giới thiệu -->
+        <div class="mission-intro">
+            <img src="images/2Pic1.png" alt="Tơ Thủi 2025 diện mạo mới">
+            <p>
+                Đến với mùa thứ ba, Tơ Thủi 2025 khoác lên mình
+                một diện mạo mới, rộng mở hơn, sâu sắc hơn với mong ước sẽ chạm đến nhiều trái tim trẻ, cùng nhau trao đi những điều tử tế một cách mạnh mẽ và chân thành nhất.
+            </p>
+        </div>
+
+        <!-- 2.2 Grid đầu tiên: Text | Image -->
+        <div class="mission-grid">
+            <div class="grid-text text-align-left">
+                <p style="font-size: 15px">
+                    Tuổi thơ - ở một nghĩa rất đẹp là nơi con người chân thật và dịu dàng nhất. Và chính những ký ức ấy, dù vụn vặt hay lặng lẽ, vẫn luôn tồn tại như một nhịp cầu, nối người với người, nối nhung nhớ với thương yêu. Là chất xúc tác để gợi lại những cảm xúc tưởng như đã mất khiến khoảng cách thế hệ rút ngắn, để những điều chưa từng được nói ra, được thấu hiểu bằng một ánh mắt, một nụ cười, một cái gật đầu đầy thấu cảm.
+                </p>
+            </div>
+            <div class="grid-image image-align-right">
+                <img src="images/2Pic2.png" alt="Ký ức tuổi thơ kết nối thế hệ">
+            </div>
+        </div>
+
+        <!-- 2.3 Grid thứ hai: Image | Text -->
+        <div class="mission-grid layout-reversed">
+            <div class="grid-image image-align-left">
+                <img src="images/2Pic3.png" alt="Câu chuyện gia đình ba thế hệ">
+            </div>
+            <div class="grid-text text-align-left" >
+                <p style="font-size: 15px">
+                    Vén bức màn sân khấu, Tơ Thủi Minishow 2025 mở ra câu chuyện về sự kết nối thông qua mối liên kết giữa ba thế hệ trong một gia đình: ông ngoại, mẹ và con trai. Trong hành trình dọn dẹp ngôi nhà của người ông vừa mất, người con trai tình cờ bước vào căn phòng kỷ vật do ông mình gìn giữ và mở ra cánh cửa thời gian - nơi những hồi ức xưa cũ được sống lại một cách rõ ràng và đong đầy cảm xúc hơn.
+                </p>
+            </div>
+        </div>
+        
+        <!-- 2.4 Grid thứ ba: Text | Image -->
+        <div class="mission-grid">
+            <div class="grid-text text-align-left">
+                <p style="font-size: 15px">
+                    Bằng việc gợi nhắc những câu chuyện tưởng chừng đã trôi vào quên lãng, rào cản tâm lý vô hình bấy lâu nay giữa các thành viên được phá bỏ, khiến họ được kết nối và trao nhau những sự thấu hiểu chân thành và sâu sắc hơn.
+                </p>
+            </div>
+            <div class="grid-image image-align-right">
+                <img src="images/2Pic4.png" alt="Sự thấu hiểu chân thành">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CÁC MODAL ẨN CHO SECTION 3 (Giữ nguyên) -->
+<div id="muc-tieu-modal" class="mission-content-modal">
+    <div class="mission-modal-content">
+        <button class="close-mission-modal">×</button>
+        <img src="images/2Mcontent.png" alt="Nội dung Mục tiêu">
+    </div>
+</div>
+<div id="su-menh-modal" class="mission-content-modal">
+    <div class="mission-modal-content"><button class="close-mission-modal">×</button><img src="images/2Scontent.png" alt="Nội dung Sứ mệnh"></div>
+</div>
+
+    <!-- SECTION 4: Ý NGHĨA TÊN GỌI -->
+    <section id="section-4" class="meaning-section">
+        <div class="transition-overlay"><img src="images/2Overlay2.png" alt="Chuyển tiếp trang trí"></div>
+        <div class="meaning-content-wrapper">
+            <div class="meaning-typo"><img src="images/2Typo1.png" alt="Ý nghĩa tên gọi Tơ Thủi"></div>
+            <div class="meaning-text" style="font-size:20px"><p>Một cái tên mang theo cả hành trình của âm nhạc, của ký ức, và của những điều tưởng đã ngủ quên nhưng vẫn luôn sống động trong tim người.</p></div>
+        </div>
+        <div class="section-footer">
+            <div class="footer-content">
+                <p class="footer-text">Hãy like và follow page của chúng mình để theo dõi các thông tin mới nhất nhé!</p>
+                <div class="footer-social-icons">
+                    <a href="https://www.facebook.com/ToThuiMinishow?locale=vi_VN" target="_blank"><img src="images/Facebook.png" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/tothuiminishow/" target="_blank"><img src="images/Instagram.png" alt="Instagram"></a>
+                    <a href="https://www.tiktok.com/@tothuiminishow" target="_blank"><img src="images/Tiktok.png" alt="Tiktok"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: THÔNG TIN GÂY QUỸ -->
+    <section id="section-5" class="fundraising-section">
+        <img src="images/2BG5.png" alt="Thông tin về mái ám" class="background-image">
+        <div class="fundraising-container">
+            <div class="left-panel"></div>
+            <div class="right-panel">
+                <div class="info-buttons">
+                    <button class="info-btn" data-modal-target="#mai-am-modal"><img src="images/2Button1.png" alt="Thông tin mái ấm"></button>
+                    <button class="info-btn" data-modal-target="#chi-tiet-modal"><img src="images/2Button2.png" alt="Thông tin chi tiết"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CÁC MODAL ẨN CHO SECTION 5 -->
+    <div id="mai-am-modal" class="info-modal"><div class="modal-content"><button class="close-info-modal">×</button><img src="images/2Adress.png" alt="Thông tin địa chỉ mái ấm"></div></div>
+    <div id="chi-tiet-modal" class="info-modal"><div class="modal-content"><button class="close-info-modal">×</button><img src="images/2Info.png" alt="Thông tin chi tiết chương trình"></div></div>
+
+    <!-- FOOTER -->
+    <footer id="lien-he">
+        <div class="footer-container">
+            <div class="footer-column footer-left">
+                <h4>VỀ TƠ THỦI MINISHOW 2025</h4>
+                <ul class="info-list">
+                    <li><i class="fas fa-map-marker-alt"></i><span><strong>Địa điểm |</strong> Nhà thiếu nhi Thành phố (Sân khấu Ban Mai)<br>36 Lê Quý Đôn, P.Xuân Hòa, TP.HCM.</span></li>
+                    <li><i class="fas fa-clock"></i><span><strong>Thời gian |</strong> 18h00 Chủ nhật, 14/09/2025</span></li>
+                </ul>
+                <h4>THÔNG TIN THÊM</h4>
+                <ul class="info-list">
+                    <li><i class="fas fa-phone"></i><span><strong>Số điện thoại |</strong> 0334711793 (Thanh Trà - Trưởng BTC)</span></li>
+                    <li><i class="fas fa-envelope"></i><span><strong>Email |</strong> <a href="mailto:tothui2025@gmail.com">tothui2025@gmail.com</a></span></li>
+                </ul>
+            </div>
+            <div class="footer-column footer-center"><img src="images/LOGO OFFICIAL.png" alt="Tơ Thủi Logo" class="footer-logo"></div>
+            <div class="footer-column footer-right">
+                <div class="social-icons">
+                    <a href="https://tothui2025.netlify.app/" target="_blank" title="Website Tơ Thủi"><i class="fas fa-home"></i></a>
+                    <a href="https://www.facebook.com/ToThuiMinishow" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/tothuiminishow/?utm_source=ig_web_button_share_sheet" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@tothuiminishow?is_from_webapp=1&sender_device=pc" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <h4>ĐĂNG KÝ VÉ TƠ THỦI MINISHOW 2025</h4>
+                <!-- ĐÃ THỐNG NHẤT CLASS -->
+                <a href="javascript:void(0);" class="footer-button open-booking-modal">Đăng ký tại đây nhé!</a>
+            </div>
+        </div>
+    </footer>
+</main>
+
+<!-- ============================================= -->
+<!-- HTML CỦA BẢNG ĐĂNG KÝ VÉ (ĐÃ THÊM VÀO) -->
+<!-- ============================================= -->
+<div class="modal-overlay">
+    <!-- Bảng chọn vé -->
+    <div class="booking-panel">
+        <button class="close-modal-btn">×</button>
+        <div class="panel-content">
+            <div class="panel-header">
+                <img src="images/Booking-logo.png" alt="Đặt vé ngay">
+            </div>
+            <p class="panel-subtitle">Chọn loại vé bạn muốn mua nhé!</p>
+            <div class="ticket-cards-container">
+                <div class="ticket-type khoanh-khac" data-price="120000">
+                    <h3 class="ticket-title"style="font-size: 15px">KHOẢNH KHẮC</h3>
+                    <p class="ticket-price">250.000 VNĐ</p>
+                    <div class="quantity-selector">
+                        <button class="quantity-btn decrease">-</button>
+                        <span class="quantity-value">0</span>
+                        <button class="quantity-btn increase">+</button>
+                    </div>
+                </div>
+                <div class="ticket-type thuc-tai" data-price="150000">
+                    <h3 class="ticket-title" style="font-size: 15px;">THỰC TẠI</h3>
+                    <p class="ticket-price">220.000 VNĐ</p>
+                    <div class="quantity-selector">
+                        <button class="quantity-btn decrease">-</button>
+                        <span class="quantity-value">0</span>
+                        <button class="quantity-btn increase">+</button>
+                    </div>
+                </div>
+                <div class="ticket-type xa-xam" data-price="200000">
+                    <h3 class="ticket-title"style="font-size: 15px">XA XĂM</h3>
+                    <p class="ticket-price">190.000 VNĐ</p>
+                    <div class="quantity-selector">
+                        <button class="quantity-btn decrease">-</button>
+                        <span class="quantity-value">0</span>
+                        <button class="quantity-btn increase">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="total-price-container">
+                <span class="total-label">Tổng cộng:</span>
+                <span class="total-value" id="total-price-value">0</span>
+            </div>
+            <button class="proceed-btn" id="proceed-to-form-btn" disabled>Tiếp tục</button>
+        </div>
+    </div>
+
+    <!-- Form điền thông tin -->
+    <div class="info-form-panel" style="display: none;">
+        <button class="close-modal-btn">×</button>
+        <h3>Thông tin người nhận vé</h3>
+        <div class="ticket-summary">
+            <div class="summary-title">Tóm tắt đơn hàng:</div>
+            <div class="summary-list"></div>
+            <div class="summary-total">Tổng cộng: <span class="total-amount"></span></div>
+        </div>
+        <form id="customer-info-form" name="submit-to-google-sheet">
+    <div id="form-ticket-summary" class="ticket-summary"></div>
+    <div class="form-group">
+        <label for="hoTen">Họ và tên</label>
+        <input type="text" id="hoTen" name="hoTen" placeholder="Nguyễn Văn A" required>
+    </div>
+    <div class="form-group">
+        <label for="soDienThoai">Số điện thoại</label>
+        <input type="tel" id="soDienThoai" name="soDienThoai" placeholder="090..." required>
+    </div>
+    <div class="form-group">
+        <label for="email">Email cá nhân</label>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+    </div>
+    <input type="hidden" name="veKhoanhKhac" id="veKhoanhKhac_hidden">
+    <input type="hidden" name="veThucTai" id="veThucTai_hidden">
+    <input type="hidden" name="veXaXam" id="veXaXam_hidden">
+    <input type="hidden" name="tongTien" id="tongTien_hidden">
+    <input type="hidden" name="thoiGianDatVe" id="thoiGianDatVe_hidden">
+    <button type="submit" class="proceed-btn submit-form-btn">XÁC NHẬN VÀ GỬI</button>
+    <div id="form-submission-status"></div>
+</form>
+    </div>
+</div>
+
+<!-- Audio element -->
+<audio id="bg-music" src="sound/SoTre.wav" loop autoplay></audio>
+
+<!-- Speaker Toggle Button -->
+<div id="speaker-toggle">
+  <img id="speaker-icon" src="https://cdn-icons-png.flaticon.com/512/727/727269.png" alt="Speaker On">
+</div>
+
+
+<!-- ============================================= -->
+<!-- SCRIPT (ĐÃ GỘP VÀ BỔ SUNG) -->
+<!-- ============================================= -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Lấy các phần tử cần thiết
+    const modalOverlay = document.querySelector('.modal-overlay');
+    const bookingPanel = document.querySelector('.booking-panel');
+    const infoFormPanel = document.querySelector('.info-form-panel');
+    const proceedBtn = document.getElementById('proceed-to-form-btn');
+    const customerForm = document.getElementById('customer-info-form');
+    const openModalBtns = document.querySelectorAll('.open-booking-modal');
+    const closeModalBtns = document.querySelectorAll('.close-modal-btn');
+    const ticketTypes = document.querySelectorAll('.ticket-type');
+    const totalValueEl = document.getElementById('total-price-value');
+    const summaryContainer = document.getElementById('form-ticket-summary');
+    let totalCost = 0;
+
+    function formatCurrency(n) {
+        return new Intl.NumberFormat('vi-VN').format(n) + ' VNĐ';
+    }
+
+    function updateTotalPrice() {
+        totalCost = 0;
+        ticketTypes.forEach(ticket => {
+            const price = parseInt(ticket.dataset.price);
+            const quantity = parseInt(ticket.querySelector('.quantity-value').textContent);
+            totalCost += price * quantity;
+        });
+        totalValueEl.textContent = formatCurrency(totalCost);
+        proceedBtn.disabled = totalCost === 0;
+    }
+
+    function openModal(event) {
+        event.preventDefault();
+        modalOverlay.classList.add('active');
+        bookingPanel.style.display = 'block';
+        infoFormPanel.style.display = 'none';
+    }
+
+    function closeModal() {
+        modalOverlay.classList.remove('active');
+    }
+
+    openModalBtns.forEach(btn => btn.addEventListener('click', openModal));
+    closeModalBtns.forEach(btn => btn.addEventListener('click', closeModal));
+    modalOverlay.addEventListener('click', (event) => {
+        if (event.target === modalOverlay) closeModal();
+    });
+
+    document.querySelectorAll('.quantity-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const quantityEl = btn.parentElement.querySelector('.quantity-value');
+            let quantity = parseInt(quantityEl.textContent);
+            if (btn.classList.contains('increase')) quantity++;
+            else if (btn.classList.contains('decrease') && quantity > 0) quantity--;
+            quantityEl.textContent = quantity;
+            updateTotalPrice();
+        });
+    });
+
+    proceedBtn.addEventListener('click', () => {
+        bookingPanel.style.display = 'none';
+        infoFormPanel.style.display = 'block';
+        // Cập nhật tóm tắt đơn hàng
+        let summaryHTML = '<h4 class="summary-title">Tóm tắt đơn hàng của bạn:</h4>';
+        ticketTypes.forEach(card => {
+            const qty = parseInt(card.querySelector('.quantity-value').textContent);
+            if (qty > 0) {
+                const name = card.querySelector('.ticket-title').textContent;
+                const dotColor = {'khoanh-khac': '#654435', 'thuc-tai': '#d45d24', 'xa-xam': '#2a5172'}[card.classList[1]];
+                summaryHTML += `<p class="summary-item"><span class="dot" style="background-color:${dotColor};"></span>${qty} x Vé Hạng ${name}</p>`;
+            }
+        });
+        summaryHTML += `<p class="summary-total">Tổng cộng: ${formatCurrency(totalCost)}</p>`;
+        summaryContainer.innerHTML = summaryHTML;
+
+        // Cập nhật hidden input
+        document.getElementById('veKhoanhKhac_hidden').value = document.querySelector('.khoanh-khac .quantity-value').textContent;
+        document.getElementById('veThucTai_hidden').value = document.querySelector('.thuc-tai .quantity-value').textContent;
+        document.getElementById('veXaXam_hidden').value = document.querySelector('.xa-xam .quantity-value').textContent;
+        document.getElementById('tongTien_hidden').value = totalCost;
+        document.getElementById('thoiGianDatVe_hidden').value = new Date().toLocaleString('vi-VN');
+    });
+
+    // Gửi form về Google Sheet
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbwHUgc8U89O_e7ID9Zxg4Oq6uwcO-N6O4aqU7TMZ4bHXL84S_gStYC1wdnwtqilZT0N/exec';
+    customerForm.addEventListener('submit', function(event) {
+        event.preventDefault();
+        const submitBtn = customerForm.querySelector('.submit-form-btn');
+        const statusEl = document.getElementById('form-submission-status');
+        submitBtn.disabled = true;
+        statusEl.textContent = 'Đang gửi thông tin, vui lòng chờ...';
+        statusEl.style.color = '';
+
+        fetch(scriptURL, { method: 'POST', body: new FormData(customerForm)})
+        .then(response => response.json())
+        .then(data => {
+            if(data.result === 'success') {
+                statusEl.textContent = 'Đặt vé thành công! Tơ Thủi sẽ sớm liên hệ với bạn.';
+                statusEl.style.color = '#4CAF50';
+                customerForm.reset();
+                // Reset vé về 0
+                ticketTypes.forEach(ticket => ticket.querySelector('.quantity-value').textContent = '0');
+                updateTotalPrice();
+                setTimeout(() => {
+                    closeModal();
+                    statusEl.textContent = '';
+                }, 5000);
+            } else {
+                throw new Error(data.error || 'Lỗi không xác định từ server.');
+            }
+        })
+        .catch(error => {
+            statusEl.textContent = 'Lỗi! Vui lòng thử lại hoặc liên hệ BTC.';
+            statusEl.style.color = '#FF4500';
+            console.error('Lỗi khi gửi form:', error);
+        })
+        .finally(() => {
+            submitBtn.disabled = false;
+        });
+    });
+
+    updateTotalPrice();
+});
+
+
+const audio = document.getElementById("bg-music");
+  const speakerIcon = document.getElementById("speaker-icon");
+
+  // Icons
+  const iconOn = "https://cdn-icons-png.flaticon.com/512/727/727269.png";
+  const iconOff = "https://cdn-icons-png.flaticon.com/512/727/727240.png";
+
+  let isMuted = false;
+
+  // Bảo đảm nhạc bắt đầu từ âm lượng thấp để tăng lên tự nhiên khi mở lại
+  audio.volume = 1;
+
+  // Xử lý khi click icon
+  speakerIcon.addEventListener("click", () => {
+    if (!isMuted) {
+      // Đang phát → giảm dần âm lượng rồi tắt
+      fadeOut(audio, () => {
+        isMuted = true;
+        speakerIcon.src = iconOff;
+        audio.pause();
+      });
+    } else {
+      // Đang tắt → phát lại và tăng dần âm lượng
+      audio.volume = 0;
+      audio.play();
+      fadeIn(audio, () => {
+        isMuted = false;
+        speakerIcon.src = iconOn;
+      });
+    }
+  });
+
+  // Hàm giảm dần âm lượng
+  function fadeOut(audioEl, onFinish) {
+    const step = 0.05;
+    const interval = setInterval(() => {
+      if (audioEl.volume > step) {
+        audioEl.volume -= step;
+      } else {
+        audioEl.volume = 0;
+        clearInterval(interval);
+        onFinish();
+      }
+    }, 100); // mỗi 100ms giảm một chút
+  }
+
+  // Hàm tăng dần âm lượng
+  function fadeIn(audioEl, onFinish) {
+    const step = 0.05;
+    const interval = setInterval(() => {
+      if (audioEl.volume < 1 - step) {
+        audioEl.volume += step;
+      } else {
+        audioEl.volume = 1;
+        clearInterval(interval);
+        onFinish();
+      }
+    }, 100);
+  }
+</script>
+
+</body>
+</html>

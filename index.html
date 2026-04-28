@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tơ Thủi - Website Thiện Nguyện</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================= -->
+    <!--          VIDEO INTRO BẮT ĐẦU                 -->
+    <!-- ============================================= -->
+    <div id="video-intro-container">
+        <!-- 
+          - autoplay: Tự động phát
+          - muted: BẮT BUỘC để autoplay hoạt động trên hầu hết trình duyệt
+          - playsinline: BẮT BUỘC để video không tự động toàn màn hình trên iPhone
+        -->
+        <video id="intro-video" autoplay muted playsinline>
+            <source src="images/bumplogo.mp4" type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ video.
+        </video>
+        <button id="skip-intro-btn">Bỏ qua</button>
+    </div>
+    <!-- ============================================= -->
+    <!--          VIDEO INTRO KẾT THÚC                 -->
+    <!-- ============================================= -->
+    <header class="main-header">
+        <nav>
+            <ul>
+                <!-- Link này chỉ đến chính nó -->
+                <li><a href="index.html">Trang chủ</a></li>
+                <!-- CÁC LINK NÀY PHẢI TRỎ VỀ CÁC SECTION CỦA TRANG INDEX.HTML -->
+                <li><a href="trang-chu.html">Về Tơ Thủi</a></li>
+                <!-- SỬA LỖI: Đổi class thành "booking-trigger" để khớp với JavaScript -->
+                <li><a href="#" class="booking-trigger">Đăng ký vé</a></li>
+                <li><a href="index.html#lien-he">Liên hệ</a></li>
+                <li class="cart-icon-li">
+                    <!-- Nút này đã đúng, không cần thay đổi -->
+                    <a href="#" class="booking-trigger" title="Giỏ hàng của bạn">
+                       <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- ============================================= -->
+        <!-- ======== PHẦN 1: LANDING SECTION ======== -->
+        <!-- ============================================= -->
+        <section id="landing">
+            <img src="images/LandingBG.png" alt="Tơ Thủi Background" class="landing-background-image">
+            <div class="landing-grid-container">
+                <div class="grid-item coin-left"><img src="images/LandingCoin2.png" alt="Đồng xu trang trí"></div>
+                <div class="grid-item typo-1"><img src="images/LandingTypo1.png" alt="Typo chính"></div>
+                <!-- SỬA LỖI: Thêm class 'booking-trigger' để JS bắt sự kiện -->
+                <div class="grid-item element-1 booking-trigger"><img src="images/Landing element 1.png" alt="Nút bấm"></div>
+                <div class="grid-item typo-2"><img src="images/LandingTypo2.png" alt="Typo chính"></div>
+            </div>
+        </section>
+        
+        <!-- ============================================= -->
+        <!-- SECTION 2 MỚI: SÂN KHẤU TƠ THỦI -->
+        <!-- ============================================= -->
+        <section id="stage-story" class="stage-section">
+            <!-- Ảnh nền của Section 2 -->
+            <img src="images/1BGstage.png" alt="Nền sân khấu Tơ Thủi" class="stage-background">
+            
+            <!-- Lớp phủ chứa nội dung chính -->
+            <div class="stage-content-wrapper">
+                <img src="images/1stage.png" alt="Nội dung sân khấu Tơ Thủi">
+            </div>
+        </section>
+        
+        <!-- ============================================= -->
+        <!-- BANNER CHUYỂN TIẾP GIỮA SECTION 2 VÀ 3 -->
+        <!-- ============================================= -->
+        <div class="full-width-overlay">
+            <a href="https://www.facebook.com/ToThuiMinishow?locale=vi_VN" target="_blank" rel="noopener noreferrer">
+                <img src="images/1Overlap1.png" alt="Chuyển tiếp trang trí">
+            </a>
+        </div>
+        
+        <!-- ============================================= -->
+        <!-- SECTION 3 MỚI: HƯỚNG DẪN -->
+        <!-- ============================================= -->
+        <section id="tutorial-section" class="tutorial-section">
+            <!-- Ảnh nền của Section 3 -->
+            <img src="images/1BG3.png" alt="Nền hướng dẫn" class="tutorial-background">
+            
+            <!-- Lớp phủ chứa nội dung chính -->
+            <div class="tutorial-content-wrapper">
+                <img src="images/1Tutorial.png" alt="Nội dung hướng dẫn">
+            </div>
+        
+            <!-- Lớp phủ "treo" ở dưới cùng của section -->
+            <div class="hanging-overlay">
+              <a href="https://www.facebook.com/ToThuiMinishow?locale=vi_VN" target="_blank" rel="noopener noreferrer">
+                <img src="images/1Overlap3.png" alt="Chuyển tiếp trang trí cuối section">
+              </a>  
+            </div>
+        </section>
+        
+        <!-- ============================================= -->
+        <!-- ======== PHẦN 4: LƯU Ý XEM KỊCH ======== -->
+        <!-- ============================================= --> 
+        <section id="dang-ky-ve" class="warning-section"> <!-- Thêm class mới để dễ định dạng -->
+            <div class="warning-board-wrapper">
+                <img src="images/Warning.png" alt="Lưu ý Tơ Thủi" class="warning-image">
+                <div class="board-container">
+                    <img src="images/board1.png" alt="Board 1" class="board-item">
+                    <img src="images/board2.png" alt="Board 2" class="board-item">
+                    <img src="images/board3.png" alt="Board 3" class="board-item">
+                    <img src="images/board4.png" alt="Board 4" class="board-item">
+                </div>
+            </div>
+        </section> <!-- Đóng section Lưu ý ở đây -->
+        
+        <!-- ============================================= -->
+        <!-- ======== PHẦN 5: COUNTDOWN SECTION (TÁCH RIÊNG) ======== -->
+        <!-- ============================================= --> 
+        <div class="countdown-wrapper"> <!-- Dùng một div bao bọc để xử lý ảnh nền -->
+            <img src="images/CDBG.png" alt="Nền Countdown" class="countdown-background-image">
+            <div class="countdown-timer">
+                <div class="timer-unit"><div class="time-value" id="days">00</div><div class="time-label">Ngày</div></div>
+                <div class="timer-unit"><div class="time-value" id="hours">00</div><div class="time-label">Giờ</div></div>
+                <div class="timer-unit"><div class="time-value" id="minutes">00</div><div class="time-label">Phút</div></div>
+                <div class="timer-unit"><div class="time-value" id="seconds">00</div><div class="time-label">Giây</div></div>
+            </div>
+        </div>
+        
+        <!-- ============================================= -->
+        <!-- ======== PHẦN 6: Thông tin chương trình ======== -->
+        <!-- ============================================= --> 
+        <section id="ve-to-thui" class="content-section">
+                <div class="info-grid-container">
+                    <div class="info-item info-header"><img src="images/Infotypo.png" alt="Thông tin chương trình"></div>
+                    <div class="info-item info-thumbnail" data-image="images/img3.jpg" data-title="Chương trình thiện nguyện" data-subtitle="VẼ NỤ CƯỜI YÊU THƯƠNG" data-text="Bằng sức mạnh của tình yêu thương. Tơ Thủi 2025 muốn tạo nên những giá trị đầy tính nhân văn đến cộng đồng. Thông qua việc gây quỹ giúp đỡ các bé khuyết tật do nhiễm chất độc màu da cam dẫn đến bại não tại Mái ấm Thiên Phước."><div class="thumbnail-content"><h3 class="info-title" style="font-size: 35px; margin-top: -20px; gap: 20px">Chương trình<br>thiện nguyện</h3><p class="info-subtitle">VẼ NỤ CƯỜI YÊU THƯƠNG</p></div></div>
+                    <div class="info-item info-thumbnail" data-image="images/img1.jpg" data-title="Đêm diễn" data-subtitle="NGHỆ THUẬT CHỈN CHU" data-text="Bằng tất cả sự nhiệt huyết của những người trẻ tại Tơ Thủi, chắc chắn sẽ mang đến những tiết mục đầy tính hấp dẫn và tỉ mỉ."><div class="thumbnail-content"><h3 class="info-title">Hình thức</h3><p class="info-subtitle">ĐÊM DIỄN<br>NGHỆ THUẬT CHỈN CHU</p></div></div>
+                    <div id="info-display" class="info-item info-display"><div class="display-content"><h2 id="display-title" class="info-title">Mục đích</h2><p id="display-subtitle" class="info-subtitle">CHỮA LÀNH BẰNG HỒI ỨC TUỔI THƠ</p><p id="display-text" class="display-main-text">Không bới móc, không đâm sâu vào nỗi đau, mà đưa khán giả về miền ký ức tuổi thơ tươi đẹp. Từ đó gợi nhớ về những tháng năm hồn nhiên, vui tươi. Với mong muốn gợi nhớ nụ cười đích thực.</p></div></div>
+                </div>
+        </section>
+
+        <!-- ============================================= -->
+        <!-- ======== PHẦN 7: LIÊN HỆ / FOOTER ======== -->
+        <!-- ============================================= -->
+        <footer id="lien-he">
+            <div class="footer-container">
+                <div class="footer-column footer-left">
+                    <h4>VỀ TƠ THỦI MINISHOW 2025</h4>
+                    <ul class="info-list">
+                        <li><i class="fas fa-map-marker-alt"></i><span><strong>Địa điểm |</strong> Nhà thiếu nhi Thành phố (Sân khấu Ban Mai)<br>36 Lê Quý Đôn, P.Xuân Hòa, TP.HCM.</span></li>
+                        <li><i class="fas fa-clock"></i><span><strong>Thời gian |</strong> 18h00 Chủ nhật, 14/09/2025</span></li>
+                    </ul>
+                    <h4>THÔNG TIN THÊM</h4>
+                    <ul class="info-list">
+                        <li><i class="fas fa-phone"></i><span><strong>Số điện thoại |</strong> 0334711793 (Thanh Trà - Trưởng BTC)</span></li>
+                        <li><i class="fas fa-envelope"></i><span><strong>Email |</strong> <a href="mailto:tothui2025@gmail.com">tothui2025@gmail.com</a></span></li>
+                    </ul>
+                </div>
+                <div class="footer-column footer-center"><img src="images/LOGO OFFICIAL.png" alt="Tơ Thủi Logo" class="footer-logo"></div>
+                <div class="footer-column footer-right">
+                    <div class="social-icons">
+                        <a href="https://tothui2025.netlify.app/" target="_blank" title="Website Tơ Thủi"><i class="fas fa-home"></i></a>
+                        <a href="https://www.facebook.com/ToThuiMinishow" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/tothuiminishow/?utm_source=ig_web_button_share_sheet" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@tothuiminishow?is_from_webapp=1&sender_device=pc" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                    <h4>ĐĂNG KÝ VÉ TƠ THỦI MINISHOW 2025</h4>
+                    <a href="#" class="footer-button booking-trigger">Đăng ký tại đây nhé!</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ======================================== -->
+    <!-- CÁC MODAL (POP-UP) ĐẶT VÉ -->
+    <!-- ======================================== -->
+    <div id="booking-modal" class="modal-overlay">
+        <div class="booking-panel"><button class="close-modal-btn">×</button><div class="panel-content"><div class="panel-header"><img src="images/Booking-logo.png" alt="Tơ Thủi Minishow 2025"></div><p class="panel-subtitle">CHỌN LOẠI VÉ CỦA BẠN</p><div class="ticket-cards-container"><div class="ticket-type khoanh-khac" data-price="250000"><h3 class="ticket-title" style="font-size: 15px">Khoảnh khắc</h3><p class="ticket-price">250.000 VNĐ</p><div class="quantity-selector"><button class="quantity-btn minus">-</button><span class="quantity-value">0</span><button class="quantity-btn plus">+</button></div></div><div class="ticket-type thuc-tai" data-price="220000"><h3 class="ticket-title" style="font-size: 15px;">Thực tại</h3><p class="ticket-price">220.000 VNĐ</p><div class="quantity-selector"><button class="quantity-btn minus">-</button><span class="quantity-value">0</span><button class="quantity-btn plus">+</button></div></div><div class="ticket-type xa-xam" data-price="190000"><h3 class="ticket-title" style="font-size: 15px;">Xa Xăm</h3><p class="ticket-price">190.000 VNĐ</p><div class="quantity-selector"><button class="quantity-btn minus">-</button><span class="quantity-value">0</span><button class="quantity-btn plus">+</button></div></div></div><div class="total-price-container"><span class="total-label">Tổng cộng:</span><span id="total-price-display" class="total-value">0 VNĐ</span></div><button id="proceed-to-form-btn" class="proceed-btn">TIẾN HÀNH ĐẶT VÉ</button></div></div>
+    </div>
+    <div id="info-form-modal" class="modal-overlay">
+        <div class="info-form-panel"><button class="close-modal-btn">×</button><div class="panel-header"><img src="images/Booking-logo.png" alt="Xác nhận thông tin"></div><h3>XÁC NHẬN THÔNG TIN ĐẶT VÉ</h3><form id="customer-info-form" name="submit-to-google-sheet"><div id="form-ticket-summary" class="ticket-summary"></div><div class="form-group"><label for="hoTen">Họ và tên</label><input type="text" id="hoTen" name="hoTen" placeholder="Nguyễn Văn A" required></div><div class="form-group"><label for="soDienThoai">Số điện thoại</label><input type="tel" id="soDienThoai" name="soDienThoai" placeholder="090..." required></div><div class="form-group"><label for="email">Email cá nhân</label><input type="email" id="email" name="email" placeholder="example@gmail.com" required></div>
+            <!-- /* <div class="form-group"><label for="facebook">Link Facebook</label><input type="url" id="facebook" name="facebook" placeholder="https://facebook.com/..." required></div> *. -->
+            <input type="hidden" name="veKhoanhKhac" id="veKhoanhKhac_hidden"><input type="hidden" name="veThucTai" id="veThucTai_hidden"><input type="hidden" name="veXaXam" id="veXaXam_hidden"><input type="hidden" name="tongTien" id="tongTien_hidden"><input type="hidden" name="thoiGianDatVe" id="thoiGianDatVe_hidden"><button type="submit" class="proceed-btn submit-form-btn">XÁC NHẬN VÀ GỬI</button></form><div id="form-submission-status"></div></div>
+    </div>
+
+    <!-- Audio element -->
+<audio id="bg-music" src="sound/SoTre.wav" loop autoplay></audio>
+
+<!-- Speaker Toggle Button -->
+<div id="speaker-toggle">
+  <img id="speaker-icon" src="https://cdn-icons-png.flaticon.com/512/727/727269.png" alt="Speaker On">
+</div>
+
+
+    <!-- ==================================================================== -->
+    <!-- THẺ SCRIPT ĐÚNG VỊ TRÍ VÀ ĐÃ ĐƯỢC SỬA LỖI -->
+    <!-- ==================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // ==========================================================
+            // SCRIPT ĐIỀU KHIỂN VIDEO INTRO
+            // ==========================================================
+            const introContainer = document.getElementById('video-intro-container');
+            const video = document.getElementById('intro-video');
+            const skipBtn = document.getElementById('skip-intro-btn');
+        
+            // Chỉ hiển thị intro MỘT LẦN mỗi phiên truy cập
+            // Nếu đã xem rồi (sessionStorage có giá trị), ẩn intro ngay lập tức
+            if (sessionStorage.getItem('introShown') === 'true') {
+                introContainer.style.display = 'none';
+            } else {
+                // Hàm để ẩn intro
+                const hideIntro = () => {
+                    // Đánh dấu là đã xem intro
+                    sessionStorage.setItem('introShown', 'true');
+                    // Thêm class 'hidden' để kích hoạt hiệu ứng mờ dần trong CSS
+                    introContainer.classList.add('hidden');
+                };
+        
+                // Gắn sự kiện: Khi video kết thúc, ẩn intro
+                video.addEventListener('ended', hideIntro);
+        
+                // Gắn sự kiện: Khi click nút "Bỏ qua", ẩn intro
+                skipBtn.addEventListener('click', hideIntro);
+            }
+        
+        });
+        document.addEventListener('DOMContentLoaded', function() {
+// ===================================
+// KHAI BÁO CÁC HÀM LOGIC
+// ===================================
+function startCountdown() {
+    // ---- PHẦN THAY ĐỔI ----
+    // 1. Xác định ngày giờ sự kiện diễn ra (YYYY, MM, DD, HH, MM, SS)
+    // Lưu ý: Tháng trong JavaScript bắt đầu từ 0 (Tháng 1 = 0, Tháng 9 = 8)
+    const eventYear = 2025;
+    const eventMonth = 8; // Tháng 9
+    const eventDay = 14;
+    const eventHour = 18; // 18:00 (6 giờ tối)
+    const eventMinute = 0;
+    
+    // 2. Tạo đối tượng Date cho ngày sự kiện THEO GIỜ UTC.
+    const targetDateUTC = new Date(Date.UTC(eventYear, eventMonth, eventDay, eventHour, eventMinute, 0));
+    
+    // 3. Chuyển đổi về múi giờ Việt Nam (UTC+7)
+    const targetDateVietnam = new Date(targetDateUTC.getTime() - (7 * 60 * 60 * 1000));
+    const targetTime = targetDateVietnam.getTime();
+
+    // ---- HẾT PHẦN THAY ĐỔI ----
+
+    // Lấy các element hiển thị thời gian từ HTML
+    const elements = {
+        days: document.getElementById('days'),
+        hours: document.getElementById('hours'),
+        minutes: document.getElementById('minutes'),
+        seconds: document.getElementById('seconds')
+    };
+
+    if (Object.values(elements).some(el => !el)) {
+        console.error("Lỗi: Không tìm thấy một hoặc nhiều phần tử của đồng hồ đếm ngược.");
+        return;
+    }
+
+    const interval = setInterval(() => {
+        const now = new Date().getTime();
+        const distance = targetTime - now;
+
+        if (distance < 0) {
+            clearInterval(interval);
+            Object.values(elements).forEach(el => el.innerText = "00");
+            return;
+        }
+
+        const formatTime = (time) => String(time).padStart(2, '0');
+
+        elements.days.innerText = formatTime(Math.floor(distance / (1000 * 60 * 60 * 24)));
+        elements.hours.innerText = formatTime(Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)));
+        elements.minutes.innerText = formatTime(Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)));
+        elements.seconds.innerText = formatTime(Math.floor((distance % (1000 * 60)) / 1000));
+    }, 1000);
+}
+
+
+
+        function initializeInfoGrid() {
+            const thumbnails = document.querySelectorAll('.info-thumbnail');
+            if (thumbnails.length === 0) return;
+            const displayPane = document.getElementById('info-display');
+            const displayTitle = document.getElementById('display-title');
+            const displaySubtitle = document.getElementById('display-subtitle');
+            const displayText = document.getElementById('display-text');
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    displayPane.style.backgroundImage = `url('${this.dataset.image}')`;
+                    displayTitle.textContent = this.dataset.title;
+                    displaySubtitle.textContent = this.dataset.subtitle;
+                    displayText.textContent = this.dataset.text;
+                });
+            });
+        }
+        
+        // ===================================
+        // LOGIC GIỎ HÀNG VÀ FORM
+        // ===================================
+        const bookingModal = document.getElementById('booking-modal');
+        const infoFormModal = document.getElementById('info-form-modal');
+        const openTriggers = document.querySelectorAll('.booking-trigger');
+        const closeButtons = document.querySelectorAll('.close-modal-btn');
+        const proceedToFormBtn = document.getElementById('proceed-to-form-btn');
+        const customerForm = document.getElementById('customer-info-form');
+        const ticketCards = document.querySelectorAll('.ticket-type');
+        const totalPriceDisplay = document.getElementById('total-price-display');
+        const formStatus = document.getElementById('form-submission-status');
+        let totalCost = 0;
+        
+        function openModal(modal) { if (modal) modal.classList.add('active'); }
+        function closeModal(modal) { if (modal) modal.classList.remove('active'); }
+        function formatCurrency(n) { return new Intl.NumberFormat('vi-VN').format(n) + ' VNĐ'; }
+        
+        function calculateTotal() {
+            totalCost = 0;
+            ticketCards.forEach(card => {
+                totalCost += parseInt(card.dataset.price) * parseInt(card.querySelector('.quantity-value').textContent);
+            });
+            totalPriceDisplay.textContent = formatCurrency(totalCost);
+            proceedToFormBtn.disabled = totalCost === 0;
+        }
+
+        openTriggers.forEach(trigger => trigger.addEventListener('click', e => {
+            e.preventDefault();
+            openModal(bookingModal);
+        }));
+
+        closeButtons.forEach(btn => btn.addEventListener('click', () => {
+            closeModal(bookingModal);
+            closeModal(infoFormModal);
+        }));
+
+        [bookingModal, infoFormModal].forEach(modal => modal.addEventListener('click', e => {
+            if (e.target === modal) closeModal(modal);
+        }));
+
+        ticketCards.forEach(card => {
+            card.querySelector('.minus').addEventListener('click', () => {
+                let qtyEl = card.querySelector('.quantity-value');
+                let qty = parseInt(qtyEl.textContent);
+                if (qty > 0) {
+                    qtyEl.textContent = qty - 1;
+                    calculateTotal();
+                }
+            });
+            card.querySelector('.plus').addEventListener('click', () => {
+                let qtyEl = card.querySelector('.quantity-value');
+                qtyEl.textContent = parseInt(qtyEl.textContent) + 1;
+                calculateTotal();
+            });
+        });
+
+        proceedToFormBtn.addEventListener('click', () => {
+            if (totalCost === 0) return;
+            const summaryContainer = document.getElementById('form-ticket-summary');
+            let summaryHTML = '<h4 class="summary-title">Tóm tắt đơn hàng của bạn:</h4>';
+            
+            document.getElementById('veKhoanhKhac_hidden').value = document.querySelector('.khoanh-khac .quantity-value').textContent;
+            document.getElementById('veThucTai_hidden').value = document.querySelector('.thuc-tai .quantity-value').textContent;
+            document.getElementById('veXaXam_hidden').value = document.querySelector('.xa-xam .quantity-value').textContent;
+            document.getElementById('tongTien_hidden').value = totalCost;
+            document.getElementById('thoiGianDatVe_hidden').value = new Date().toLocaleString('vi-VN');
+
+            ticketCards.forEach(card => {
+                const qty = parseInt(card.querySelector('.quantity-value').textContent);
+                if (qty > 0) {
+                    const name = card.querySelector('.ticket-title').textContent;
+                    const dotColor = {'khoanh-khac': '#654435', 'thuc-tai': '#d45d24', 'xa-xam': '#2a5172'}[card.classList[1]];
+                    summaryHTML += `<p class="summary-item"><span class="dot" style="background-color:${dotColor};"></span>${qty} x Vé Hạng ${name}</p>`;
+                }
+            });
+
+            summaryHTML += `<p class="summary-total">Tổng cộng: ${formatCurrency(totalCost)}</p>`;
+            summaryContainer.innerHTML = summaryHTML;
+            closeModal(bookingModal);
+            openModal(infoFormModal);
+        });
+        
+        // !!! QUAN TRỌNG: DÁN URL WEB APP CỦA BẠN VÀO ĐÂY !!!
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbwHUgc8U89O_e7ID9Zxg4Oq6uwcO-N6O4aqU7TMZ4bHXL84S_gStYC1wdnwtqilZT0N/exec';       
+        customerForm.addEventListener('submit', e => {
+            e.preventDefault();
+            const submitBtn = customerForm.querySelector('.submit-form-btn');
+            submitBtn.disabled = true;
+            formStatus.textContent = 'Đang gửi thông tin, vui lòng chờ...';
+
+            fetch(scriptURL, { method: 'POST', body: new FormData(customerForm)})
+            .then(response => response.json()) // Chuyển đổi phản hồi thành JSON
+            .then(data => {
+                if(data.result === 'success') {
+                    formStatus.textContent = 'Đặt vé thành công! Tơ Thủi sẽ sớm liên hệ với bạn.';
+                    formStatus.style.color = '#7CFC00';
+                    customerForm.reset();
+                    // Đặt lại số lượng vé về 0
+                    document.querySelectorAll('.quantity-value').forEach(el => el.textContent = '0');
+                    calculateTotal();
+                    setTimeout(() => {
+                        closeModal(infoFormModal);
+                        formStatus.textContent = '';
+                    }, 5000);
+                } else {
+                    // Xử lý lỗi từ server (nếu có)
+                    throw new Error(data.error || 'Lỗi không xác định từ server.');
+                }
+            })
+            .catch(error => {
+                formStatus.textContent = 'Lỗi! Vui lòng thử lại hoặc liên hệ BTC.';
+                formStatus.style.color = '#FF4500';
+                console.error('Lỗi khi gửi form:', error);
+            })
+            .finally(() => {
+                submitBtn.disabled = false;
+            });
+        });
+
+        // ===================================
+        // KHỞI CHẠY CÁC HÀM BAN ĐẦU
+        // ===================================
+        startCountdown();
+        initializeInfoGrid();
+        calculateTotal(); 
+
+    });
+
+
+    const audio = document.getElementById("bg-music");
+  const speakerIcon = document.getElementById("speaker-icon");
+
+  // Icons
+  const iconOn = "https://cdn-icons-png.flaticon.com/512/727/727269.png";
+  const iconOff = "https://cdn-icons-png.flaticon.com/512/727/727240.png";
+
+  let isMuted = false;
+
+  // Bảo đảm nhạc bắt đầu từ âm lượng thấp để tăng lên tự nhiên khi mở lại
+  audio.volume = 1;
+
+  // Xử lý khi click icon
+  speakerIcon.addEventListener("click", () => {
+    if (!isMuted) {
+      // Đang phát → giảm dần âm lượng rồi tắt
+      fadeOut(audio, () => {
+        isMuted = true;
+        speakerIcon.src = iconOff;
+        audio.pause();
+      });
+    } else {
+      // Đang tắt → phát lại và tăng dần âm lượng
+      audio.volume = 0;
+      audio.play();
+      fadeIn(audio, () => {
+        isMuted = false;
+        speakerIcon.src = iconOn;
+      });
+    }
+  });
+
+  // Hàm giảm dần âm lượng
+  function fadeOut(audioEl, onFinish) {
+    const step = 0.05;
+    const interval = setInterval(() => {
+      if (audioEl.volume > step) {
+        audioEl.volume -= step;
+      } else {
+        audioEl.volume = 0;
+        clearInterval(interval);
+        onFinish();
+      }
+    }, 100); // mỗi 100ms giảm một chút
+  }
+
+  // Hàm tăng dần âm lượng
+  function fadeIn(audioEl, onFinish) {
+    const step = 0.05;
+    const interval = setInterval(() => {
+      if (audioEl.volume < 1 - step) {
+        audioEl.volume += step;
+      } else {
+        audioEl.volume = 1;
+        clearInterval(interval);
+        onFinish();
+      }
+    }, 100);
+  }
+    </script>
+</body>
+</html>
